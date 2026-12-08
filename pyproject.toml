@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmgsa-svm"
+version = "1.0.0"
+description = "DMGSA-SVM: a dual-view memetic gravitational search wrapper for intrusion detection in IoT networks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Youssef Boulkhiout", email = "youssef.boulkhiout@univ-setif.dz" }]
+keywords = ["intrusion detection", "feature selection", "gravitational search algorithm", "kernel PCA",
+            "SVM", "metaheuristics", "IoT security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.10",
+    "joblib>=1.3",
+    "pyyaml>=6.0",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+dmgsa-svm = "dmgsa_svm.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/youssefboulkhiout/DMGSA-SVM"
+Issues = "https://github.com/youssefboulkhiout/DMGSA-SVM/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"

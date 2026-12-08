@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "DMGSA-SVM"
+abstract: >-
+  Python implementation of DMGSA-SVM, a dual-view memetic gravitational search wrapper
+  for intrusion detection in IoT networks, with thirteen baseline wrappers, the
+  experimental protocol, and the raw results of the accompanying article.
+type: software
+version: 1.0.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/youssefboulkhiout/DMGSA-SVM"
+keywords:
+  - intrusion detection
+  - feature selection
+  - gravitational search algorithm
+  - kernel PCA
+  - support vector machine
+  - IoT security
+authors:
+  - family-names: Boulkhiout
+    given-names: Youssef
+    email: youssef.boulkhiout@univ-setif.dz
+    orcid: "https://orcid.org/0000-0002-5469-3442"
+    affiliation: "Department of Computer Science, Faculty of Sciences, Setif 1 University - Ferhat ABBAS, Setif 19000, Algeria"
+preferred-citation:
+  type: article
+  title: "DMGSA-SVM: a dual-view memetic gravitational search wrapper for intrusion detection in IoT networks"
+  authors:
+    - family-names: Boulkhiout
+      given-names: Youssef
+      email: youssef.boulkhiout@univ-setif.dz
+      orcid: "https://orcid.org/0000-0002-5469-3442"
+      affiliation: "Department of Computer Science, Faculty of Sciences, Setif 1 University - Ferhat ABBAS, Setif 19000, Algeria"
+  year: 2026
+  status: submitted
