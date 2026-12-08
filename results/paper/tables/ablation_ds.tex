@@ -1,0 +1,15 @@
+\begin{table*}[!t]\centering\caption{Ablation study: cross-validated accuracy (\%) of each variant per dataset (SVM-RBF, mean of five runs) and average rank across datasets (1 = best).}\label{tab:ablation-ds}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccc}\toprule
+Variant & NSL-KDD & KDD CUP 99 & CIC-IDS2017 & RT-IoT2022 & TON\_IoT & ASEADOS-SDN-IoT & Edge-IIoTset & Rank \\ \midrule
+\textbf{DMGSA (full)} & 98.41 & 99.57 & 97.34 & 99.08 & 99.00 & 91.33 & 97.67 & 4.21 \\ \midrule
+w/o raw view (kPCA only) & 97.84 & 99.48 & 97.23 & 99.12 & 98.95 & 91.15 & 97.72 & 5.57 \\
+w/o kPCA view (raw only) & 97.83 & 99.42 & 95.04 & 98.65 & 97.67 & 91.07 & 96.23 & 9.00 \\
+w/o MI prior & 98.43 & 99.64 & 97.34 & 99.10 & 98.88 & 91.28 & 97.83 & 3.57 \\
+w/o opposition init. & 98.33 & 99.64 & 97.32 & 99.15 & 99.10 & 91.21 & 97.64 & 4.00 \\
+w/o memory term ($c=0$) & 98.29 & 99.65 & 97.26 & 99.10 & 98.83 & 91.33 & 97.47 & 5.21 \\
+S-shaped transfer & 98.04 & 99.64 & 97.24 & 99.09 & 98.92 & 91.18 & 97.12 & 6.07 \\
+w/o local search & 98.54 & 99.68 & 97.29 & 99.04 & 98.92 & 91.35 & 97.68 & 3.57 \\
+w/o restart & 98.40 & 99.65 & 97.36 & 99.08 & 98.91 & 91.38 & 97.64 & 3.79 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

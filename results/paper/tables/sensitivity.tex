@@ -1,0 +1,17 @@
+\begin{table*}[!t]\centering\caption{Sensitivity of DMGSA to three parameters (SVM-RBF, mean of three runs, seeds 42--44). One parameter is changed at a time; the default value is underlined. CV = cross-validated accuracy (\%), Test = held-out accuracy (\%), $|s|$ = selected columns.}\label{tab:sens}
+\resizebox{\textwidth}{!}{\begin{tabular}{llccccccccc}\toprule
+ & & \multicolumn{3}{c}{NSL-KDD} & \multicolumn{3}{c}{CIC-IDS2017} & \multicolumn{3}{c}{Edge-IIoTset} \\ \cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Parameter & Value & CV & Test & $|s|$ & CV & Test & $|s|$ & CV & Test & $|s|$ \\ \midrule
+$w$ (accuracy weight) & 0.90 & 98.41 & 77.84 & 12.7 & 97.22 & 96.98 & 23.3 & 97.32 & 97.33 & 10.3 \\
+ & \underline{0.95} & 98.61 & 75.70 & 15.0 & 97.34 & 97.05 & 35.0 & 97.86 & 97.80 & 10.3 \\
+ & 0.99 & 98.63 & 76.84 & 21.3 & 97.29 & 97.12 & 46.0 & 97.73 & 97.75 & 22.3 \\
+\midrule
+$c$ (memory coefficient) & 0.5 & 98.49 & 78.51 & 15.3 & 97.27 & 96.99 & 36.0 & 97.74 & 97.83 & 13.0 \\
+ & \underline{1.0} & 98.61 & 75.70 & 15.0 & 97.34 & 97.05 & 35.0 & 97.86 & 97.80 & 10.3 \\
+ & 2.0 & 98.44 & 76.97 & 15.0 & 97.20 & 96.93 & 35.0 & 98.06 & 97.89 & 10.7 \\
+\midrule
+$\beta$ (MI initialisation bias) & 0.4 & 98.61 & 76.27 & 15.7 & 97.18 & 96.87 & 38.3 & 97.66 & 97.70 & 18.0 \\
+ & \underline{0.8} & 98.61 & 75.70 & 15.0 & 97.34 & 97.05 & 35.0 & 97.86 & 97.80 & 10.3 \\
+ & 1.0 & 98.58 & 79.27 & 13.7 & 97.24 & 96.92 & 40.7 & 97.62 & 97.65 & 10.0 \\
+\bottomrule
+\end{tabular}}\end{table*}

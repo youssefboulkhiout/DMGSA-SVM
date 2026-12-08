@@ -1,0 +1,170 @@
+start main_nsl_kdd 18:56
+end   main_nsl_kdd 19:19 rc=0
+start main_kdd99 19:19
+end   main_kdd99 19:32 rc=0
+start main_cicids2017 19:32
+end   main_cicids2017 20:16 rc=0
+start main_RT-IoT2022 20:16
+end   main_RT-IoT2022 20:41 rc=0
+start main_TON_IoT_network 20:41
+start main_TON_IoT_network 20:41
+end   main_TON_IoT_network 21:00 rc=0
+start main_ASEADOS_SDN_IoT 21:00
+end   main_ASEADOS_SDN_IoT 21:46 rc=0
+start main_ML-EdgeIIoT 21:46
+end   main_ML-EdgeIIoT 22:10 rc=0
+start abl_views_nsl_kdd 22:10
+start abl_views_nsl_kdd 22:10
+end   abl_views_nsl_kdd 22:15 rc=0
+start abl_noprior_nsl_kdd 22:15
+end   abl_noprior_nsl_kdd 22:19 rc=0
+start abl_noobl_nsl_kdd 22:19
+end   abl_noobl_nsl_kdd 22:23 rc=0
+start abl_nomem_nsl_kdd 22:23
+end   abl_nomem_nsl_kdd 22:26 rc=0
+start abl_sigmoid_nsl_kdd 22:26
+end   abl_sigmoid_nsl_kdd 22:33 rc=0
+start abl_nols_nsl_kdd 22:33
+end   abl_nols_nsl_kdd 22:36 rc=0
+start abl_norestart_nsl_kdd 22:36
+end   abl_norestart_nsl_kdd 22:40 rc=0
+start abl_views_kdd99 22:40
+end   abl_views_kdd99 22:42 rc=0
+start abl_noprior_kdd99 22:42
+end   abl_noprior_kdd99 22:44 rc=0
+start abl_noobl_kdd99 22:44
+end   abl_noobl_kdd99 22:47 rc=0
+start abl_nomem_kdd99 22:47
+end   abl_nomem_kdd99 22:49 rc=0
+start abl_sigmoid_kdd99 22:49
+end   abl_sigmoid_kdd99 22:53 rc=0
+start abl_nols_kdd99 22:53
+end   abl_nols_kdd99 22:56 rc=0
+start abl_norestart_kdd99 22:56
+end   abl_norestart_kdd99 22:58 rc=0
+start abl_views_cicids2017 22:58
+end   abl_views_cicids2017 23:09 rc=0
+start abl_noprior_cicids2017 23:09
+end   abl_noprior_cicids2017 23:16 rc=0
+start abl_noobl_cicids2017 23:16
+end   abl_noobl_cicids2017 23:22 rc=0
+start abl_nomem_cicids2017 23:22
+end   abl_nomem_cicids2017 23:27 rc=0
+start abl_sigmoid_cicids2017 23:27
+end   abl_sigmoid_cicids2017 23:38 rc=0
+start abl_nols_cicids2017 23:38
+end   abl_nols_cicids2017 23:44 rc=0
+start abl_norestart_cicids2017 23:44
+end   abl_norestart_cicids2017 23:50 rc=0
+start abl_views_RT-IoT2022 23:50
+start abl_views_RT-IoT2022 23:50
+end   abl_views_RT-IoT2022 23:56 rc=0
+start abl_noprior_RT-IoT2022 23:56
+end   abl_noprior_RT-IoT2022 23:59 rc=0
+start abl_noobl_RT-IoT2022 23:59
+end   abl_noobl_RT-IoT2022 00:03 rc=0
+start abl_nomem_RT-IoT2022 00:03
+end   abl_nomem_RT-IoT2022 00:06 rc=0
+start abl_sigmoid_RT-IoT2022 00:06
+end   abl_sigmoid_RT-IoT2022 00:11 rc=0
+start abl_nols_RT-IoT2022 00:11
+end   abl_nols_RT-IoT2022 00:15 rc=0
+start abl_norestart_RT-IoT2022 00:15
+end   abl_norestart_RT-IoT2022 00:18 rc=0
+start abl_views_TON_IoT_network 00:18
+end   abl_views_TON_IoT_network 00:22 rc=0
+start abl_noprior_TON_IoT_network 00:22
+end   abl_noprior_TON_IoT_network 00:25 rc=0
+start abl_noobl_TON_IoT_network 00:25
+end   abl_noobl_TON_IoT_network 00:29 rc=0
+start abl_nomem_TON_IoT_network 00:29
+end   abl_nomem_TON_IoT_network 00:32 rc=0
+start abl_sigmoid_TON_IoT_network 00:32
+end   abl_sigmoid_TON_IoT_network 00:37 rc=0
+start abl_nols_TON_IoT_network 00:37
+end   abl_nols_TON_IoT_network 00:40 rc=0
+start abl_norestart_TON_IoT_network 00:40
+end   abl_norestart_TON_IoT_network 00:43 rc=0
+start abl_views_ASEADOS_SDN_IoT 00:43
+start abl_views_ASEADOS_SDN_IoT 00:51
+end   abl_views_ASEADOS_SDN_IoT 01:02 rc=0
+start abl_noprior_ASEADOS_SDN_IoT 01:02
+end   abl_noprior_ASEADOS_SDN_IoT 01:10 rc=0
+start abl_noobl_ASEADOS_SDN_IoT 01:10
+end   abl_noobl_ASEADOS_SDN_IoT 01:19 rc=0
+start abl_nomem_ASEADOS_SDN_IoT 01:19
+end   abl_nomem_ASEADOS_SDN_IoT 01:26 rc=0
+start abl_sigmoid_ASEADOS_SDN_IoT 01:26
+end   abl_sigmoid_ASEADOS_SDN_IoT 01:40 rc=0
+start abl_nols_ASEADOS_SDN_IoT 01:40
+end   abl_nols_ASEADOS_SDN_IoT 01:49 rc=0
+start abl_norestart_ASEADOS_SDN_IoT 01:49
+end   abl_norestart_ASEADOS_SDN_IoT 01:56 rc=0
+start abl_views_ML-EdgeIIoT 01:56
+start abl_views_ML-EdgeIIoT 02:05
+end   abl_views_ML-EdgeIIoT 02:11 rc=0
+start abl_noprior_ML-EdgeIIoT 02:11
+end   abl_noprior_ML-EdgeIIoT 02:16 rc=0
+start abl_noobl_ML-EdgeIIoT 02:16
+end   abl_noobl_ML-EdgeIIoT 02:21 rc=0
+start abl_nomem_ML-EdgeIIoT 02:21
+end   abl_nomem_ML-EdgeIIoT 02:25 rc=0
+start abl_sigmoid_ML-EdgeIIoT 02:25
+end   abl_sigmoid_ML-EdgeIIoT 02:34 rc=0
+start abl_nols_ML-EdgeIIoT 02:34
+end   abl_nols_ML-EdgeIIoT 02:38 rc=0
+start abl_norestart_ML-EdgeIIoT 02:38
+end   abl_norestart_ML-EdgeIIoT 02:42 rc=0
+start sens_w090_nsl_kdd 02:42
+end   sens_w090_nsl_kdd 02:44 rc=0
+start sens_w099_nsl_kdd 02:44
+end   sens_w099_nsl_kdd 02:47 rc=0
+start sens_c05_nsl_kdd 02:47
+end   sens_c05_nsl_kdd 02:49 rc=0
+start sens_c20_nsl_kdd 02:49
+end   sens_c20_nsl_kdd 02:52 rc=0
+start sens_b04_nsl_kdd 02:52
+end   sens_b04_nsl_kdd 02:54 rc=0
+start sens_b10_nsl_kdd 02:54
+end   sens_b10_nsl_kdd 02:56 rc=0
+start sens_w090_cicids2017 02:56
+end   sens_w090_cicids2017 03:00 rc=0
+start sens_w099_cicids2017 03:00
+end   sens_w099_cicids2017 03:04 rc=0
+start sens_c05_cicids2017 03:04
+end   sens_c05_cicids2017 03:08 rc=0
+start sens_c20_cicids2017 03:08
+end   sens_c20_cicids2017 03:12 rc=0
+start sens_b04_cicids2017 03:12
+end   sens_b04_cicids2017 03:17 rc=0
+start sens_b10_cicids2017 03:17
+end   sens_b10_cicids2017 03:20 rc=0
+start sens_w090_ML-EdgeIIoT 03:20
+end   sens_w090_ML-EdgeIIoT 03:23 rc=0
+start sens_w099_ML-EdgeIIoT 03:23
+end   sens_w099_ML-EdgeIIoT 03:25 rc=0
+start sens_c05_ML-EdgeIIoT 03:25
+end   sens_c05_ML-EdgeIIoT 03:28 rc=0
+start sens_c20_ML-EdgeIIoT 03:28
+end   sens_c20_ML-EdgeIIoT 03:30 rc=0
+start sens_b04_ML-EdgeIIoT 03:30
+end   sens_b04_ML-EdgeIIoT 03:33 rc=0
+start sens_b10_ML-EdgeIIoT 03:33
+end   sens_b10_ML-EdgeIIoT 03:35 rc=0
+ALLDONE
+start abl_full_nsl_kdd 03:35
+end   abl_full_nsl_kdd 03:39 rc=0
+start abl_full_kdd99 03:39
+end   abl_full_kdd99 03:41 rc=0
+start abl_full_cicids2017 03:41
+end   abl_full_cicids2017 03:48 rc=0
+start abl_full_RT-IoT2022 03:48
+start abl_full_RT-IoT2022 03:48
+end   abl_full_RT-IoT2022 03:51 rc=0
+start abl_full_TON_IoT_network 03:51
+end   abl_full_TON_IoT_network 03:54 rc=0
+start abl_full_ASEADOS_SDN_IoT 03:54
+end   abl_full_ASEADOS_SDN_IoT 04:02 rc=0
+start abl_full_ML-EdgeIIoT 04:02
+end   abl_full_ML-EdgeIIoT 04:06 rc=0
+CTRLDONE

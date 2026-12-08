@@ -1,0 +1,17 @@
+\begin{table*}[!t]\centering\caption{Ablation study (SVM-RBF, five runs per variant, seeds 42--46, all seven datasets). Means over the 35 (dataset, run) results of CV accuracy, held-out accuracy and held-out FPR (\%), number of selected columns $|s|$ and runtime (s), with the paired difference $\Delta$ from the full model. $^{*}$: significant under a Wilcoxon signed-rank test over the 35 pairs with Holm correction over the eight variants (accuracy and FPR only). Runtimes carry some machine noise. Per-dataset CV accuracies are given in Table~\ref{tab:ablation-ds}.}\label{tab:ablation}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccccc}\toprule
+ & \multicolumn{2}{c}{CV accuracy} & \multicolumn{2}{c}{Held-out accuracy} & \multicolumn{2}{c}{Held-out FPR} & \multicolumn{2}{c}{Columns $|s|$} & \multicolumn{2}{c}{Runtime (s)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Variant & Mean & $\Delta$ & Mean & $\Delta$ & Mean & $\Delta$ & Mean & $\Delta$ & Mean & $\Delta$ \\ \midrule
+\textbf{DMGSA (full)} & 97.49 & -- & 92.68 & -- & 5.46 & -- & 20.3 & -- & 46.7 & -- \\ \midrule
+w/o raw view (kPCA only) & 97.35 & -0.13 & 93.15 & +0.47 & 5.63 & +0.17 & 9.6 & -10.7 & 35.0 & -11.7 \\
+w/o kPCA view (raw only) & 96.56 & -0.93$^{*}$ & 91.59 & -1.09$^{*}$ & 8.48 & +3.02$^{*}$ & 12.0 & -8.3 & 29.5 & -17.2 \\
+w/o MI prior & 97.50 & +0.01 & 93.61 & +0.93 & 5.17 & -0.29 & 19.3 & -1.0 & 51.5 & +4.8 \\
+w/o opposition init. & 97.49 & -0.00 & 93.23 & +0.55 & 5.17 & -0.29 & 20.5 & +0.2 & 52.6 & +5.9 \\
+w/o memory term ($c=0$) & 97.42 & -0.07 & 93.52 & +0.84 & 5.63 & +0.17 & 25.0 & +4.7 & 39.0 & -7.7 \\
+S-shaped transfer & 97.32 & -0.17$^{*}$ & 93.16 & +0.47 & 5.81 & +0.35 & 28.5 & +8.1 & 90.9 & +44.2 \\
+w/o local search & 97.50 & +0.01 & 93.39 & +0.71 & 5.26 & -0.20 & 20.1 & -0.2 & 49.5 & +2.8 \\
+w/o restart & 97.49 & +0.00 & 92.96 & +0.28 & 5.46 & +0.00 & 21.2 & +0.9 & 42.2 & -4.5 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
