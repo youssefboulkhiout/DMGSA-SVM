@@ -1,0 +1,35 @@
+# Settings used for every result in the paper (same as `--preset medium`).
+# Use with:  dmgsa-svm run --config configs/medium.yaml --data data --name my_run
+n_runs: 3              # the paper: 2 (screening), 8 more (confirmatory), 5 (ablation), 3 (sensitivity)
+cv_folds: 10
+seed: 42               # run r uses seed + r for the subsets, the CV folds and the search
+n_jobs: -1             # parallel fitness evaluations; use 1 if parallel jobs fail on your machine
+data:
+  root: data
+  n_train: 6000        # stratified training subset
+  n_test: 5000         # stratified test subset
+  test_fraction: 0.2   # hold-out split for the datasets without an official test file
+kpca:
+  kernel: rbf
+  fit_size: 3000       # kernel PCA is fitted on a stratified subset of this size
+svm:
+  C: 1.0
+  gamma: scale
+  degree: 3
+  coef0: 1.0
+  eval_kernels: [rbf, poly, linear]
+optim:
+  pop_size: 30
+  max_iter: 100
+  w_acc: 0.95          # fitness = w * accuracy + (1 - w) * (1 - |s| / D)
+  inner_folds: 3       # CV folds inside the fitness
+  opt_size: 2000       # records used by the fitness
+  # DMGSA
+  mgsa_c_mem: 1.0      # memory coefficient c
+  mgsa_init_bias: 0.8  # MI initialisation bias beta
+  mgsa_ls_every: 5     # local search every L iterations
+  mgsa_ls_trials: 4    # local moves per local search
+  mgsa_restart: 15     # restart after P iterations without improvement
+  mgsa_transfer: tanh  # V-shaped |tanh(v)| transfer
+  mgsa_use_prior: true
+  mgsa_obl: true

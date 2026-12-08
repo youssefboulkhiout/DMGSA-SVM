@@ -1,0 +1,21 @@
+# Full budget with 10 runs and 10000/5000 records (same as `--preset paper`, the package defaults).
+# This is the protocol of the PcGSA-SVM study; the DMGSA-SVM results use configs/medium.yaml.
+n_runs: 10
+cv_folds: 10
+seed: 42
+data:
+  n_train: 10000
+  n_test: 5000
+kpca:
+  kernel: rbf
+  fit_size: 3000
+svm:
+  C: 1.0
+  gamma: scale
+  eval_kernels: [rbf, poly, linear]
+optim:
+  pop_size: 30
+  max_iter: 100
+  w_acc: 0.95
+  inner_folds: 3
+  opt_size: 2000

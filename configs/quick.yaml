@@ -1,0 +1,12 @@
+# Smoke-test budget (same as `--preset quick`): minutes instead of hours.
+n_runs: 2
+cv_folds: 10
+data:
+  n_train: 3000
+  n_test: 3000
+kpca:
+  fit_size: 2000
+optim:
+  pop_size: 10
+  max_iter: 15
+  opt_size: 1000
