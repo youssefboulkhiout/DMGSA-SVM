@@ -1,0 +1,90 @@
+{
+  "datasets": [
+    "cicids2017"
+  ],
+  "methods": [
+    "DMGSA"
+  ],
+  "n_runs": 3,
+  "cv_folds": 10,
+  "seed": 42,
+  "n_jobs": -1,
+  "output_dir": "results",
+  "data": {
+    "root": "data",
+    "n_train": 6000,
+    "n_test": 5000,
+    "cic_test_fraction": 0.2,
+    "cic_attack_labels": [
+      "DoS"
+    ],
+    "test_fraction": 0.2,
+    "label_column": null,
+    "normal_labels": null,
+    "drop_columns": [],
+    "max_categories": 256
+  },
+  "kpca": {
+    "kernel": "rbf",
+    "gamma": null,
+    "n_components": null,
+    "fit_size": 3000
+  },
+  "svm": {
+    "C": 1.0,
+    "gamma": "scale",
+    "degree": 3,
+    "coef0": 1.0,
+    "fitness_kernel": "rbf",
+    "eval_kernels": [
+      "rbf",
+      "poly",
+      "linear"
+    ],
+    "max_iter": 200000
+  },
+  "optim": {
+    "pop_size": 30,
+    "max_iter": 100,
+    "w_acc": 0.95,
+    "inner_folds": 3,
+    "opt_size": 2000,
+    "patience": null,
+    "transfer": "sigmoid",
+    "G0": 100.0,
+    "alpha": 20.0,
+    "kbest": false,
+    "vmax": 6.0,
+    "pso_w_max": 0.9,
+    "pso_w_min": 0.4,
+    "pso_c1": 2.0,
+    "pso_c2": 2.0,
+    "bba_qmin": 0.0,
+    "bba_qmax": 2.0,
+    "bba_loudness": 0.9,
+    "bba_pulse_rate": 0.5,
+    "bba_alpha": 0.9,
+    "bba_gamma": 0.9,
+    "ga_crossover": 0.8,
+    "ga_mutation": null,
+    "ga_tournament": 3,
+    "ga_elite": 2,
+    "woa_b": 1.0,
+    "sca_a": 2.0,
+    "de_F": 0.5,
+    "de_CR": 0.9,
+    "cs_pa": 0.25,
+    "cs_beta": 1.5,
+    "fa_alpha": 0.5,
+    "fa_beta0": 1.0,
+    "fa_gamma": 1.0,
+    "mgsa_c_mem": 1.0,
+    "mgsa_ls_every": 5,
+    "mgsa_ls_trials": 4,
+    "mgsa_restart": 15,
+    "mgsa_init_bias": 0.4,
+    "mgsa_use_prior": true,
+    "mgsa_obl": true,
+    "mgsa_transfer": "tanh"
+  }
+}
