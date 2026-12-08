@@ -1,0 +1,514 @@
+[
+ {
+  "run": 0,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   3,
+   9,
+   15,
+   41,
+   54,
+   56,
+   64,
+   68,
+   77
+  ],
+  "fitness": 0.9907133813156411,
+  "search_accuracy": 0.9960012486249368
+ },
+ {
+  "run": 0,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   3,
+   4,
+   6,
+   17,
+   19,
+   20,
+   25,
+   27,
+   33,
+   34
+  ],
+  "fitness": 0.979731774960685,
+  "search_accuracy": 0.9915019967493731
+ },
+ {
+  "run": 0,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   12,
+   22,
+   35,
+   36,
+   37,
+   40
+  ],
+  "fitness": 0.9888848258797431,
+  "search_accuracy": 0.9960019990004998
+ },
+ {
+  "run": 0,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   3,
+   9,
+   22,
+   35,
+   36,
+   38
+  ],
+  "fitness": 0.9898343511171244,
+  "search_accuracy": 0.9970014992503748
+ },
+ {
+  "run": 1,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   32,
+   41,
+   49,
+   61,
+   65,
+   71
+  ],
+  "fitness": 0.9930166993702297,
+  "search_accuracy": 0.9965002483743112
+ },
+ {
+  "run": 1,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   3,
+   6,
+   7,
+   8,
+   10,
+   14,
+   15,
+   20,
+   21,
+   34
+  ],
+  "fitness": 0.9844794011475915,
+  "search_accuracy": 0.9964994979987484
+ },
+ {
+  "run": 1,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   1,
+   3,
+   7,
+   9,
+   33
+  ],
+  "fitness": 0.9910524375986767,
+  "search_accuracy": 0.9969999984992489
+ },
+ {
+  "run": 1,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   1,
+   3,
+   7,
+   12,
+   33
+  ],
+  "fitness": 0.9910524375986767,
+  "search_accuracy": 0.9969999984992489
+ },
+ {
+  "run": 2,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   22,
+   29,
+   31,
+   33,
+   47,
+   54
+  ],
+  "fitness": 0.9930174122270148,
+  "search_accuracy": 0.9965009987498744
+ },
+ {
+  "run": 2,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   6,
+   8,
+   12,
+   22,
+   25,
+   29,
+   32,
+   34
+  ],
+  "fitness": 0.980745798638072,
+  "search_accuracy": 0.9900019959989975
+ },
+ {
+  "run": 2,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   7,
+   23,
+   24,
+   27,
+   31
+  ],
+  "fitness": 0.9901036252180802,
+  "search_accuracy": 0.9960012486249368
+ },
+ {
+  "run": 2,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   7,
+   23,
+   24,
+   27,
+   33
+  ],
+  "fitness": 0.9901029123612953,
+  "search_accuracy": 0.9960004982493738
+ },
+ {
+  "run": 3,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   0,
+   11,
+   25,
+   48,
+   50,
+   53,
+   54,
+   55,
+   63
+  ],
+  "fitness": 0.9916621936962376,
+  "search_accuracy": 0.9969999984992489
+ },
+ {
+  "run": 3,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   1,
+   2,
+   4,
+   12,
+   15,
+   17,
+   23,
+   24,
+   33,
+   34,
+   38
+  ],
+  "fitness": 0.9804113132403256,
+  "search_accuracy": 0.9935009972491232
+ },
+ {
+  "run": 3,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   1,
+   2,
+   7,
+   9,
+   25,
+   39
+  ],
+  "fitness": 0.9879317363584378,
+  "search_accuracy": 0.99499874687281
+ },
+ {
+  "run": 3,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   1,
+   7,
+   9,
+   24,
+   32,
+   36,
+   39
+  ],
+  "fitness": 0.9881386505897422,
+  "search_accuracy": 0.9965002483743114
+ },
+ {
+  "run": 4,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   26,
+   35,
+   41,
+   48,
+   52
+  ],
+  "fitness": 0.9926755045168401,
+  "search_accuracy": 0.9954992473733104
+ },
+ {
+  "run": 4,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   0,
+   1,
+   7,
+   11,
+   23,
+   28,
+   29,
+   38,
+   40
+  ],
+  "fitness": 0.9809477228718828,
+  "search_accuracy": 0.9914982448715582
+ },
+ {
+  "run": 4,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   1,
+   4,
+   33,
+   38,
+   39
+  ],
+  "fitness": 0.9891519614103443,
+  "search_accuracy": 0.9949994972483728
+ },
+ {
+  "run": 4,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   4,
+   7,
+   22,
+   26,
+   36,
+   38
+  ],
+  "fitness": 0.9869843496914108,
+  "search_accuracy": 0.9940014977496237
+ },
+ {
+  "run": 5,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   11,
+   33,
+   37,
+   49,
+   50,
+   53,
+   69
+  ],
+  "fitness": 0.9919328935107631,
+  "search_accuracy": 0.9960012486249368
+ },
+ {
+  "run": 5,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   2,
+   3,
+   5,
+   9,
+   26,
+   29,
+   34,
+   36,
+   37
+  ],
+  "fitness": 0.978575335491999,
+  "search_accuracy": 0.9890009949979964
+ },
+ {
+  "run": 5,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   1,
+   2,
+   3,
+   9,
+   39
+  ],
+  "fitness": 0.9877262478407028,
+  "search_accuracy": 0.9934987461224343
+ },
+ {
+  "run": 5,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   3,
+   7,
+   9,
+   22,
+   33,
+   36
+  ],
+  "fitness": 0.9898336382603395,
+  "search_accuracy": 0.9970007488748118
+ },
+ {
+  "run": 6,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   12,
+   23,
+   25,
+   31,
+   33,
+   52,
+   56,
+   62,
+   76
+  ],
+  "fitness": 0.990237192983381,
+  "search_accuracy": 0.9954999977488734
+ },
+ {
+  "run": 6,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   9,
+   11,
+   13,
+   14,
+   21,
+   30,
+   32,
+   33
+  ],
+  "fitness": 0.9768165622381807,
+  "search_accuracy": 0.9910007458733096
+ },
+ {
+  "run": 6,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "fitness": 0.990846236224157,
+  "search_accuracy": 0.9954992473733103
+ },
+ {
+  "run": 6,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   1,
+   3,
+   7,
+   9,
+   33
+  ],
+  "fitness": 0.9905755364096316,
+  "search_accuracy": 0.9964979972476224
+ },
+ {
+  "run": 7,
+  "method": "DMGSA",
+  "dim": 82,
+  "selected": [
+   9,
+   11,
+   35,
+   47,
+   53,
+   57
+  ],
+  "fitness": 0.9939647988940417,
+  "search_accuracy": 0.9974982478730605
+ },
+ {
+  "run": 7,
+  "method": "PcGSA",
+  "dim": 41,
+  "selected": [
+   0,
+   4,
+   8,
+   16,
+   20,
+   23,
+   24,
+   28,
+   31,
+   33,
+   36,
+   38
+  ],
+  "fitness": 0.9796651379503245,
+  "search_accuracy": 0.9939992466229347
+ },
+ {
+  "run": 7,
+  "method": "GWO",
+  "dim": 41,
+  "selected": [
+   3,
+   7,
+   9,
+   23,
+   34
+  ],
+  "fitness": 0.9915272002173674,
+  "search_accuracy": 0.9974997486241864
+ },
+ {
+  "run": 7,
+  "method": "GA",
+  "dim": 41,
+  "selected": [
+   1,
+   4,
+   7,
+   11,
+   31
+  ],
+  "fitness": 0.9910517247418918,
+  "search_accuracy": 0.9969992481236859
+ }
+]
