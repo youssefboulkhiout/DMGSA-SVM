@@ -1,0 +1,147 @@
+[
+ {
+  "run": 0,
+  "method": "PcMGSA",
+  "dim": 41,
+  "selected": [
+   2,
+   5,
+   14,
+   26,
+   31
+  ],
+  "fitness": 0.9882038618865328,
+  "search_accuracy": 0.9940014977496237
+ },
+ {
+  "run": 0,
+  "method": "MGSA",
+  "dim": 41,
+  "selected": [
+   7,
+   9,
+   23,
+   25,
+   31,
+   36,
+   39
+  ],
+  "fitness": 0.9881379377329573,
+  "search_accuracy": 0.9964994979987484
+ },
+ {
+  "run": 1,
+  "method": "PcMGSA",
+  "dim": 41,
+  "selected": [
+   1,
+   7,
+   8,
+   20,
+   30,
+   40
+  ],
+  "fitness": 0.9893588756416489,
+  "search_accuracy": 0.9965009987498744
+ },
+ {
+  "run": 1,
+  "method": "MGSA",
+  "dim": 41,
+  "selected": [
+   3,
+   7,
+   9,
+   23,
+   36
+  ],
+  "fitness": 0.9905769621232012,
+  "search_accuracy": 0.9964994979987484
+ },
+ {
+  "run": 2,
+  "method": "PcMGSA",
+  "dim": 41,
+  "selected": [
+   1,
+   2,
+   15,
+   22,
+   30,
+   34
+  ],
+  "fitness": 0.9888834001661734,
+  "search_accuracy": 0.9960004982493738
+ },
+ {
+  "run": 2,
+  "method": "MGSA",
+  "dim": 41,
+  "selected": [
+   9,
+   22,
+   25,
+   35,
+   36,
+   40
+  ],
+  "fitness": 0.9903091137358151,
+  "search_accuracy": 0.9975012493753125
+ },
+ {
+  "run": 3,
+  "method": "PcMGSA",
+  "dim": 41,
+  "selected": [
+   1,
+   8,
+   16,
+   38,
+   39
+  ],
+  "fitness": 0.9905776749799861,
+  "search_accuracy": 0.9965002483743114
+ },
+ {
+  "run": 3,
+  "method": "MGSA",
+  "dim": 41,
+  "selected": [
+   3,
+   7,
+   9,
+   22,
+   33
+  ],
+  "fitness": 0.9901014866477257,
+  "search_accuracy": 0.9959989974982478
+ },
+ {
+  "run": 4,
+  "method": "PcMGSA",
+  "dim": 41,
+  "selected": [
+   2,
+   5,
+   7,
+   20,
+   39
+  ],
+  "fitness": 0.9901043380748651,
+  "search_accuracy": 0.9960019990004998
+ },
+ {
+  "run": 4,
+  "method": "MGSA",
+  "dim": 41,
+  "selected": [
+   1,
+   7,
+   25,
+   27,
+   31
+  ],
+  "fitness": 0.9896288625993896,
+  "search_accuracy": 0.9955014984999994
+ }
+]

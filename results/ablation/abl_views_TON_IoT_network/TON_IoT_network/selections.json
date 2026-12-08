@@ -1,0 +1,163 @@
+[
+ {
+  "run": 0,
+  "method": "PcMGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   9,
+   11,
+   17,
+   25,
+   28
+  ],
+  "fitness": 0.9813838749370984,
+  "search_accuracy": 0.988501244873059
+ },
+ {
+  "run": 0,
+  "method": "MGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   1,
+   2,
+   7,
+   9,
+   18,
+   19,
+   21
+  ],
+  "fitness": 0.9640907254850284,
+  "search_accuracy": 0.972996984990988
+ },
+ {
+  "run": 1,
+  "method": "PcMGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   7,
+   8,
+   9,
+   13,
+   14,
+   28,
+   31
+  ],
+  "fitness": 0.984515498083714,
+  "search_accuracy": 0.9944967456211834
+ },
+ {
+  "run": 1,
+  "method": "MGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   1,
+   2,
+   7,
+   18,
+   19,
+   36
+  ],
+  "fitness": 0.9696492046192196,
+  "search_accuracy": 0.9774984879932406
+ },
+ {
+  "run": 2,
+  "method": "PcMGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   4,
+   7,
+   15,
+   16,
+   33
+  ],
+  "fitness": 0.983282925411861,
+  "search_accuracy": 0.9905002453728091
+ },
+ {
+  "run": 2,
+  "method": "MGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   1,
+   2,
+   7,
+   11,
+   18,
+   19,
+   22,
+   38
+  ],
+  "fitness": 0.9675655675280861,
+  "search_accuracy": 0.9780042411226818
+ },
+ {
+  "run": 3,
+  "method": "PcMGSA",
+  "dim": 39,
+  "selected": [
+   2,
+   8,
+   10,
+   14,
+   20
+  ],
+  "fitness": 0.9788642609857002,
+  "search_accuracy": 0.9844994919957438
+ },
+ {
+  "run": 3,
+  "method": "MGSA",
+  "dim": 39,
+  "selected": [
+   0,
+   1,
+   2,
+   7,
+   18,
+   19,
+   27
+  ],
+  "fitness": 0.9644261029568376,
+  "search_accuracy": 0.9720004862433648
+ },
+ {
+  "run": 4,
+  "method": "PcMGSA",
+  "dim": 39,
+  "selected": [
+   3,
+   9,
+   11,
+   20,
+   24,
+   26,
+   30
+  ],
+  "fitness": 0.981526111511119,
+  "search_accuracy": 0.9900004952478715
+ },
+ {
+  "run": 4,
+  "method": "MGSA",
+  "dim": 39,
+  "selected": [
+   1,
+   2,
+   3,
+   8,
+   9,
+   18,
+   19,
+   22
+  ],
+  "fitness": 0.9526957097796679,
+  "search_accuracy": 0.9610022316169243
+ }
+]
